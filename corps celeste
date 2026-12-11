@@ -1,0 +1,205 @@
+{
+  "Nom": "mcd",
+  "Version": 1,
+  "Entites": [
+    {
+      "Id": "52791508-54fe-4257-9ba7-b270e9806cfb",
+      "Nom": "TERRE",
+      "X": 240,
+      "Y": 350,
+      "Attributs": [
+        {
+          "Nom": "roche",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "gaz",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "liquide",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "cbc50443-ad22-4577-b2ac-fa9f9a93bb13",
+      "Nom": "MERCURE",
+      "X": 200,
+      "Y": 530,
+      "Attributs": [
+        {
+          "Nom": "roche",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "gaz",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "dce57fb3-922f-42c1-8ef5-713caa743537",
+      "Nom": "VENUS",
+      "X": 220,
+      "Y": 430,
+      "Attributs": [
+        {
+          "Nom": "roche",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "gaz",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "72f3b712-0c0b-456e-802d-c597d4927139",
+      "Nom": "MARS",
+      "X": 300,
+      "Y": 280,
+      "Attributs": [
+        {
+          "Nom": "roche",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "gaz",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "liquide",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "697270cb-1e88-4c6d-b0ff-756577085bbc",
+      "Nom": "JUPITER",
+      "X": 380,
+      "Y": 210,
+      "Attributs": [
+        {
+          "Nom": "gaz",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "9c94784b-b205-4edf-ad37-f691a9ac9fb0",
+      "Nom": "SATURE",
+      "X": 480,
+      "Y": 150,
+      "Attributs": [
+        {
+          "Nom": "gaz",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "c26b8231-dcd3-4c8e-ada2-961cc44e4964",
+      "Nom": "URANUS",
+      "X": 600,
+      "Y": 90,
+      "Attributs": [
+        {
+          "Nom": "gaz",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "702fc4f7-a351-4e9e-9315-ec61e7a1f25e",
+      "Nom": "NEPTUNE",
+      "X": 750,
+      "Y": 60,
+      "Attributs": [
+        {
+          "Nom": "gaz",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    }
+  ],
+  "Associations": [
+    {
+      "Pattes": [
+        {
+          "EntiteId": "52791508-54fe-4257-9ba7-b270e9806cfb",
+          "Cardinalite": "1,n",
+          "Role": ""
+        }
+      ],
+      "Id": "5964ddfc-d080-4956-90bf-3cd8d23654d9",
+      "Nom": "TERRE LUNE",
+      "X": 70,
+      "Y": 320,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "cbc50443-ad22-4577-b2ac-fa9f9a93bb13",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "dce57fb3-922f-42c1-8ef5-713caa743537",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "52791508-54fe-4257-9ba7-b270e9806cfb",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "72f3b712-0c0b-456e-802d-c597d4927139",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "697270cb-1e88-4c6d-b0ff-756577085bbc",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "9c94784b-b205-4edf-ad37-f691a9ac9fb0",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "c26b8231-dcd3-4c8e-ada2-961cc44e4964",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "702fc4f7-a351-4e9e-9315-ec61e7a1f25e",
+          "Cardinalite": "1,n",
+          "Role": ""
+        }
+      ],
+      "Id": "3d358b86-f915-492b-94c1-ca596c141af1",
+      "Nom": "SOLEIL",
+      "X": 260,
+      "Y": 650,
+      "Attributs": []
+    }
+  ]
+}
